@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kubera - AI-powered financial assistant chatbot for financial advice and information">
+    <title>Kubera - The financial help AI bot</title>
+    <link rel="stylesheet" href="/static/css/home.css">
+    <link rel="stylesheet" href="/static/css/audio-styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="brand-heading">
+                <h1>Kubera</h1>
+            </div>
+            <div class="header-right">
+                <select id="languageSelect" class="language-select" aria-label="Select language" title="Select language">
+                    {% for name, code in languages.items() | sort %}
+                    <option value="{{ name }}" data-code="{{ code }}" {% if name == 'English' %}selected{% endif %}>{{ name }}</option>
+                    {% endfor %}
+                </select>
+                <button id="clearBtn" class="clear-chat-btn" aria-label="Clear chat history" title="Clear chat history">
+                    🗑️
+                </button>
+                <button id="themeToggle" class="theme-toggle" aria-label="Switch to dark mode" title="Toggle dark/light theme">
+                    🌓
+                </button>
+                <div class="imgSection">
+                    <img id="headerImg" src="/static/images/Gemini_Generated_Image_290vmj290vmj290v.png" alt="Kubera AI assistant avatar">
+                    <div id="onlineBtn" role="status" aria-label="Online"></div>
+                </div>
+            </div>
+        </header>
+
+        <main class="wrap">
+            <div class="chat-card" role="region" aria-label="Chat interface">
+                <div class="chat-head">
+                    <div class="mainSpace" id="mainSpace">
+                        <img id="mainSpaceImage" src="/static/images/Gemini_Generated_Image_i0dc9gi0dc9gi0dc-removebg-preview.png" alt="Financial icon">
+                        <div class="mainSpaceHeading">
+                            <h2>Let's talk about your finances?</h2>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="messages" id="messages" role="log" aria-live="polite" aria-atomic="false" aria-relevant="additions">
+                    <!-- Messages will be appended here -->
+                </div>
+
+                <form id="composer" class="composer" autocomplete="off" aria-label="Message input form">
+                    <label for="textInput" class="sr-only">Type your message</label>
+                    <input id="textInput" name="msg" type="text" placeholder="Type your message..." required aria-required="true" maxlength="5000" />
+                    <button type="submit" id="sendBtn" aria-label="Send message">
+                        <span class="send-icon" aria-hidden="true"></span>
+                    </button>
+                </form>
+            </div>
+        </main>
+    </div>
+    <script src="/static/js/script.js"></script>
+</body>
+</html>

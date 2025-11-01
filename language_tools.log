@@ -1,0 +1,279 @@
+2025-11-01 01:02:44,515 - ollama_language_tools.spell_corrector - INFO - Initialized SpellCorrector with model: llama3.2
+2025-11-01 01:02:44,516 - ollama_language_tools.spell_corrector - INFO - Starting spell correction
+2025-11-01 01:03:06,667 - ollama_language_tools.spell_corrector - INFO - Spell correction successful
+2025-11-01 01:03:06,667 - ollama_language_tools.transliterator - INFO - Initialized Transliterator with model: llama3.2
+2025-11-01 01:03:06,668 - ollama_language_tools.transliterator - INFO - Starting transliteration to Latin
+2025-11-01 01:03:11,899 - ollama_language_tools.transliterator - INFO - Transliteration successful
+2025-11-01 01:03:11,900 - ollama_language_tools.any_to_english - INFO - Initialized AnyToEnglishTranslator with model: llama3.2
+2025-11-01 01:03:11,900 - ollama_language_tools.any_to_english - INFO - Starting translation to English
+2025-11-01 01:03:15,241 - ollama_language_tools.any_to_english - INFO - Translation successful
+2025-11-01 01:06:18,674 - ollama_language_tools.spell_corrector - INFO - Initialized SpellCorrector with model: llama3.2
+2025-11-01 01:06:18,677 - ollama_language_tools.spell_corrector - INFO - Starting spell correction
+2025-11-01 01:06:33,954 - ollama_language_tools.spell_corrector - INFO - Spell correction successful
+2025-11-01 01:06:33,954 - ollama_language_tools.transliterator - INFO - Initialized Transliterator with model: llama3.2
+2025-11-01 01:06:33,955 - ollama_language_tools.transliterator - INFO - Starting transliteration to Latin
+2025-11-01 01:06:38,228 - ollama_language_tools.transliterator - INFO - Transliteration successful
+2025-11-01 01:06:38,230 - ollama_language_tools.any_to_english - INFO - Initialized AnyToEnglishTranslator with model: llama3.2
+2025-11-01 01:06:38,230 - ollama_language_tools.any_to_english - INFO - Starting translation to English
+2025-11-01 01:06:41,448 - ollama_language_tools.any_to_english - INFO - Translation successful
+2025-11-01 01:07:37,206 - ollama_language_tools.english_to_any_audio - INFO - Initialized EnglishToAnyTranslator with model: llama3.2
+2025-11-01 01:07:37,208 - ollama_language_tools.english_to_any_audio - INFO - Starting translation to telugu
+2025-11-01 01:11:40,632 - ollama_language_tools.any_to_english - INFO - Initialized AnyToEnglishTranslator with model: llama3.2
+2025-11-01 01:11:40,633 - ollama_language_tools.any_to_english - INFO - Starting translation to English
+2025-11-01 01:11:55,999 - ollama_language_tools.any_to_english - INFO - Translation successful
+2025-11-01 01:12:41,827 - ollama_language_tools.english_to_any_audio - INFO - Initialized EnglishToAnyTranslator with model: llama3.2
+2025-11-01 01:12:41,828 - ollama_language_tools.english_to_any_audio - INFO - Starting translation to telugu
+2025-11-01 01:13:37,940 - ollama_language_tools.english_to_any_audio - INFO - Translation successful
+2025-11-01 01:18:14,206 - ollama_language_tools.any_to_english - INFO - Initialized AnyToEnglishTranslator with model: llama3.2
+2025-11-01 01:18:14,207 - ollama_language_tools.any_to_english - INFO - Starting translation to English
+2025-11-01 01:18:20,276 - ollama_language_tools.any_to_english - INFO - Translation successful
+2025-11-01 01:19:50,999 - ollama_language_tools.english_to_any_audio - INFO - Initialized EnglishToAnyTranslator with model: llama3.2
+2025-11-01 01:19:51,000 - ollama_language_tools.english_to_any_audio - INFO - Starting translation to telugu
+2025-11-01 01:21:53,043 - ollama_language_tools.english_to_any_audio - ERROR - Translation failed
+2025-11-01 01:29:09,251 - ollama_language_tools.spell_corrector - INFO - Initialized SpellCorrector with model: llama3.2
+2025-11-01 01:29:09,251 - ollama_language_tools.spell_corrector - INFO - Starting spell correction
+2025-11-01 01:29:22,786 - ollama_language_tools.spell_corrector - INFO - Spell correction successful
+2025-11-01 01:29:22,787 - ollama_language_tools.transliterator - INFO - Initialized Transliterator with model: llama3.2
+2025-11-01 01:29:22,787 - ollama_language_tools.transliterator - INFO - Starting transliteration to Latin
+2025-11-01 01:29:25,560 - ollama_language_tools.transliterator - INFO - Transliteration successful
+2025-11-01 01:29:25,560 - ollama_language_tools.any_to_english - INFO - Initialized AnyToEnglishTranslator with model: llama3.2
+2025-11-01 01:29:25,560 - ollama_language_tools.any_to_english - INFO - Starting translation to English
+2025-11-01 01:29:28,212 - ollama_language_tools.any_to_english - INFO - Translation successful
+2025-11-01 01:29:52,181 - ollama_language_tools.english_to_any_audio - INFO - Initialized EnglishToAnyTranslator with model: llama3.2
+2025-11-01 01:29:52,181 - ollama_language_tools.english_to_any_audio - INFO - Starting translation to telugu
+2025-11-01 01:35:00,610 - ollama_language_tools.any_to_english - INFO - Initialized AnyToEnglishTranslator with model: llama3.2
+2025-11-01 01:35:00,611 - ollama_language_tools.any_to_english - INFO - Starting translation to English
+2025-11-01 01:35:03,495 - ollama_language_tools.any_to_english - INFO - Translation successful
+2025-11-01 01:35:26,683 - ollama_language_tools.english_to_any_audio - INFO - Initialized EnglishToAnyTranslator with model: llama3.2
+2025-11-01 01:35:26,683 - ollama_language_tools.english_to_any_audio - INFO - Starting translation to telugu
+2025-11-01 01:35:53,375 - ollama_language_tools.english_to_any_audio - INFO - Translation successful
+2025-11-01 01:37:54,568 - ollama_language_tools.any_to_english - INFO - Initialized AnyToEnglishTranslator with model: llama3.2
+2025-11-01 01:37:54,568 - ollama_language_tools.any_to_english - INFO - Starting translation to English
+2025-11-01 01:38:06,828 - ollama_language_tools.any_to_english - INFO - Translation successful
+2025-11-01 01:38:31,036 - ollama_language_tools.english_to_any_audio - INFO - Initialized EnglishToAnyTranslator with model: llama3.2
+2025-11-01 01:38:31,036 - ollama_language_tools.english_to_any_audio - INFO - Starting translation to telugu
+2025-11-01 01:38:50,529 - ollama_language_tools.english_to_any_audio - INFO - Translation successful
+2025-11-01 01:40:08,052 - ollama_language_tools.any_to_english - INFO - Initialized AnyToEnglishTranslator with model: llama3.2
+2025-11-01 01:40:08,052 - ollama_language_tools.any_to_english - INFO - Starting translation to English
+2025-11-01 01:40:21,658 - ollama_language_tools.any_to_english - INFO - Translation successful
+2025-11-01 01:41:30,347 - ollama_language_tools.any_to_english - INFO - Initialized AnyToEnglishTranslator with model: llama3.2
+2025-11-01 01:41:30,347 - ollama_language_tools.any_to_english - INFO - Starting translation to English
+2025-11-01 01:41:44,152 - ollama_language_tools.any_to_english - INFO - Translation successful
+2025-11-01 01:41:59,892 - ollama_language_tools.any_to_english - INFO - Initialized AnyToEnglishTranslator with model: llama3.2
+2025-11-01 01:41:59,893 - ollama_language_tools.any_to_english - INFO - Starting translation to English
+2025-11-01 01:42:06,881 - ollama_language_tools.english_to_any_audio - INFO - Initialized EnglishToAnyTranslator with model: llama3.2
+2025-11-01 01:42:06,881 - ollama_language_tools.english_to_any_audio - INFO - Starting translation to telugu
+2025-11-01 01:42:11,943 - ollama_language_tools.any_to_english - INFO - Translation successful
+2025-11-01 01:42:23,699 - ollama_language_tools.english_to_any_audio - INFO - Translation successful
+2025-11-01 01:42:39,993 - ollama_language_tools.english_to_any_audio - INFO - Initialized EnglishToAnyTranslator with model: llama3.2
+2025-11-01 01:42:39,993 - ollama_language_tools.english_to_any_audio - INFO - Starting translation to telugu
+2025-11-01 01:42:57,714 - ollama_language_tools.english_to_any_audio - INFO - Translation successful
+2025-11-01 01:48:18,692 - ollama_language_tools.any_to_english - INFO - Initialized AnyToEnglishTranslator with model: llama3.2
+2025-11-01 01:48:18,693 - ollama_language_tools.any_to_english - INFO - Starting translation to English
+2025-11-01 01:48:32,913 - ollama_language_tools.any_to_english - INFO - Translation successful
+2025-11-01 01:49:03,742 - ollama_language_tools.english_to_any_audio - INFO - Initialized EnglishToAnyTranslator with model: llama3.2
+2025-11-01 01:49:03,742 - ollama_language_tools.english_to_any_audio - INFO - Starting translation to telugu
+2025-11-01 01:50:24,242 - ollama_language_tools.english_to_any_audio - INFO - Translation successful
+2025-11-01 01:56:37,196 - ollama_language_tools.any_to_english - INFO - Initialized AnyToEnglishTranslator with model: llama3.2
+2025-11-01 01:56:37,196 - ollama_language_tools.any_to_english - INFO - Starting translation to English
+2025-11-01 01:56:45,576 - ollama_language_tools.any_to_english - INFO - Translation successful
+2025-11-01 01:57:11,402 - ollama_language_tools.english_to_any_audio - INFO - Initialized EnglishToAnyTranslator with model: llama3.2
+2025-11-01 01:57:11,402 - ollama_language_tools.english_to_any_audio - INFO - Starting translation to telugu
+2025-11-01 01:57:19,738 - ollama_language_tools.english_to_any_audio - INFO - Translation successful
+2025-11-01 01:58:43,291 - ollama_language_tools.any_to_english - INFO - Initialized AnyToEnglishTranslator with model: llama3.2
+2025-11-01 01:58:43,291 - ollama_language_tools.any_to_english - INFO - Starting translation to English
+2025-11-01 01:58:46,153 - ollama_language_tools.any_to_english - INFO - Translation successful
+2025-11-01 01:59:17,979 - ollama_language_tools.english_to_any_audio - INFO - Initialized EnglishToAnyTranslator with model: llama3.2
+2025-11-01 01:59:17,980 - ollama_language_tools.english_to_any_audio - INFO - Starting translation to telugu
+2025-11-01 01:59:35,538 - ollama_language_tools.english_to_any_audio - INFO - Translation successful
+2025-11-01 02:00:18,741 - ollama_language_tools.any_to_english - INFO - Initialized AnyToEnglishTranslator with model: llama3.2
+2025-11-01 02:00:18,741 - ollama_language_tools.any_to_english - INFO - Starting translation to English
+2025-11-01 02:00:21,622 - ollama_language_tools.any_to_english - INFO - Translation successful
+2025-11-01 02:00:46,905 - ollama_language_tools.english_to_any_audio - INFO - Initialized EnglishToAnyTranslator with model: llama3.2
+2025-11-01 02:00:46,905 - ollama_language_tools.english_to_any_audio - INFO - Starting translation to telugu
+2025-11-01 02:01:11,551 - ollama_language_tools.english_to_any_audio - INFO - Translation successful
+2025-11-01 02:06:14,246 - ollama_language_tools.any_to_english - INFO - Initialized AnyToEnglishTranslator with model: llama3.2
+2025-11-01 02:06:14,246 - ollama_language_tools.any_to_english - INFO - Starting translation to English
+2025-11-01 02:06:21,731 - ollama_language_tools.any_to_english - INFO - Translation successful
+2025-11-01 02:07:01,327 - ollama_language_tools.english_to_any_audio - INFO - Initialized EnglishToAnyTranslator with model: llama3.2
+2025-11-01 02:07:01,328 - ollama_language_tools.english_to_any_audio - INFO - Starting translation to greek
+2025-11-01 02:07:19,997 - ollama_language_tools.english_to_any_audio - INFO - Translation successful
+2025-11-01 02:19:35,869 - ollama_language_tools.any_to_english - INFO - Initialized AnyToEnglishTranslator with model: llama3.2
+2025-11-01 02:19:35,870 - ollama_language_tools.any_to_english - INFO - Starting translation to English
+2025-11-01 02:19:44,184 - ollama_language_tools.any_to_english - INFO - Translation successful
+2025-11-01 02:20:11,915 - ollama_language_tools.english_to_any_audio - INFO - Initialized EnglishToAnyTranslator with model: llama3.2
+2025-11-01 02:20:11,915 - ollama_language_tools.english_to_any_audio - INFO - Starting translation to greek
+2025-11-01 02:20:29,701 - ollama_language_tools.english_to_any_audio - INFO - Translation successful
+2025-11-01 02:23:45,397 - ollama_language_tools.any_to_english - INFO - Initialized AnyToEnglishTranslator with model: llama3.2
+2025-11-01 02:23:45,397 - ollama_language_tools.any_to_english - INFO - Starting translation to English
+2025-11-01 02:23:48,594 - ollama_language_tools.any_to_english - INFO - Translation successful
+2025-11-01 02:24:13,020 - ollama_language_tools.english_to_any_audio - INFO - Initialized EnglishToAnyTranslator with model: llama3.2
+2025-11-01 02:24:13,021 - ollama_language_tools.english_to_any_audio - INFO - Starting translation to telugu
+2025-11-01 02:24:28,844 - ollama_language_tools.english_to_any_audio - INFO - Translation successful
+2025-11-01 02:25:41,302 - ollama_language_tools.any_to_english - INFO - Initialized AnyToEnglishTranslator with model: llama3.2
+2025-11-01 02:25:41,303 - ollama_language_tools.any_to_english - INFO - Starting translation to English
+2025-11-01 02:25:44,492 - ollama_language_tools.any_to_english - INFO - Translation successful
+2025-11-01 02:26:31,672 - ollama_language_tools.english_to_any_audio - INFO - Initialized EnglishToAnyTranslator with model: llama3.2
+2025-11-01 02:26:31,673 - ollama_language_tools.english_to_any_audio - INFO - Starting translation to hindi
+2025-11-01 02:26:47,628 - ollama_language_tools.english_to_any_audio - INFO - Translation successful
+2025-11-01 02:31:20,526 - ollama_language_tools.any_to_english - INFO - Initialized AnyToEnglishTranslator with model: llama3.2
+2025-11-01 02:31:20,526 - ollama_language_tools.any_to_english - INFO - Starting translation to English
+2025-11-01 02:31:23,446 - ollama_language_tools.any_to_english - INFO - Translation successful
+2025-11-01 02:31:53,870 - ollama_language_tools.english_to_any_audio - INFO - Initialized EnglishToAnyTranslator with model: llama3.2
+2025-11-01 02:31:53,871 - ollama_language_tools.english_to_any_audio - INFO - Starting translation to hindi
+2025-11-01 02:32:04,291 - ollama_language_tools.english_to_any_audio - INFO - Translation successful
+2025-11-01 02:32:16,177 - ollama_language_tools.english_to_any_audio - INFO - Initialized EnglishToAnyTranslator with model: llama3.2
+2025-11-01 02:32:16,178 - ollama_language_tools.english_to_any_audio - INFO - Generating audio for hindi
+2025-11-01 02:32:17,306 - ollama_language_tools.english_to_any_audio - INFO - Audio saved to: C:\Users\ngoku\Downloads\hackathon\audio_outputs\translation_hindi_20251101_023216.mp3
+2025-11-01 02:32:17,352 - ollama_language_tools.english_to_any_audio - WARNING - Could not play audio: [WinError 2] The system cannot find the file specified
+2025-11-01 02:33:30,894 - ollama_language_tools.english_to_any_audio - INFO - Initialized EnglishToAnyTranslator with model: llama3.2
+2025-11-01 02:33:30,895 - ollama_language_tools.english_to_any_audio - INFO - Generating audio for hindi
+2025-11-01 02:33:31,575 - ollama_language_tools.english_to_any_audio - INFO - Audio saved to: C:\Users\ngoku\Downloads\hackathon\audio_outputs\translation_hindi_20251101_023330.mp3
+2025-11-01 02:33:31,600 - ollama_language_tools.english_to_any_audio - WARNING - Could not play audio: [WinError 2] The system cannot find the file specified
+2025-11-01 02:34:31,423 - ollama_language_tools.english_to_any_audio - INFO - Initialized EnglishToAnyTranslator with model: llama3.2
+2025-11-01 02:34:31,424 - ollama_language_tools.english_to_any_audio - INFO - Generating audio for hindi
+2025-11-01 02:34:31,961 - ollama_language_tools.english_to_any_audio - INFO - Audio saved to: C:\Users\ngoku\Downloads\hackathon\audio_outputs\translation_hindi_20251101_023431.mp3
+2025-11-01 02:34:31,986 - ollama_language_tools.english_to_any_audio - WARNING - Could not play audio: [WinError 2] The system cannot find the file specified
+2025-11-01 02:35:38,957 - ollama_language_tools.english_to_any_audio - INFO - Initialized EnglishToAnyTranslator with model: llama3.2
+2025-11-01 02:35:38,958 - ollama_language_tools.english_to_any_audio - INFO - Generating audio for hindi
+2025-11-01 02:35:39,320 - ollama_language_tools.english_to_any_audio - INFO - Audio saved to: C:\Users\ngoku\Downloads\hackathon\audio_outputs\translation_hindi_20251101_023538.mp3
+2025-11-01 02:35:39,349 - ollama_language_tools.english_to_any_audio - WARNING - Could not play audio: [WinError 2] The system cannot find the file specified
+2025-11-01 02:35:53,521 - ollama_language_tools.english_to_any_audio - INFO - Initialized EnglishToAnyTranslator with model: llama3.2
+2025-11-01 02:35:53,522 - ollama_language_tools.english_to_any_audio - INFO - Generating audio for hindi
+2025-11-01 02:35:56,307 - ollama_language_tools.english_to_any_audio - INFO - Audio saved to: C:\Users\ngoku\Downloads\hackathon\audio_outputs\translation_hindi_20251101_023553.mp3
+2025-11-01 02:35:56,339 - ollama_language_tools.english_to_any_audio - WARNING - Could not play audio: [WinError 2] The system cannot find the file specified
+2025-11-01 02:36:21,507 - ollama_language_tools.english_to_any_audio - INFO - Initialized EnglishToAnyTranslator with model: llama3.2
+2025-11-01 02:36:21,507 - ollama_language_tools.english_to_any_audio - INFO - Generating audio for hindi
+2025-11-01 02:36:23,697 - ollama_language_tools.english_to_any_audio - INFO - Initialized EnglishToAnyTranslator with model: llama3.2
+2025-11-01 02:36:23,698 - ollama_language_tools.english_to_any_audio - INFO - Generating audio for hindi
+2025-11-01 02:36:24,276 - ollama_language_tools.english_to_any_audio - INFO - Audio saved to: C:\Users\ngoku\Downloads\hackathon\audio_outputs\translation_hindi_20251101_023621.mp3
+2025-11-01 02:36:24,295 - ollama_language_tools.english_to_any_audio - WARNING - Could not play audio: [WinError 2] The system cannot find the file specified
+2025-11-01 02:36:26,262 - ollama_language_tools.english_to_any_audio - INFO - Audio saved to: C:\Users\ngoku\Downloads\hackathon\audio_outputs\translation_hindi_20251101_023623.mp3
+2025-11-01 02:36:26,286 - ollama_language_tools.english_to_any_audio - WARNING - Could not play audio: [WinError 2] The system cannot find the file specified
+2025-11-01 02:36:56,544 - ollama_language_tools.any_to_english - INFO - Initialized AnyToEnglishTranslator with model: llama3.2
+2025-11-01 02:36:56,544 - ollama_language_tools.any_to_english - INFO - Starting translation to English
+2025-11-01 02:36:59,407 - ollama_language_tools.any_to_english - INFO - Translation successful
+2025-11-01 02:37:32,051 - ollama_language_tools.english_to_any_audio - INFO - Initialized EnglishToAnyTranslator with model: llama3.2
+2025-11-01 02:37:32,051 - ollama_language_tools.english_to_any_audio - INFO - Starting translation to telugu
+2025-11-01 02:37:52,418 - ollama_language_tools.english_to_any_audio - INFO - Translation successful
+2025-11-01 02:38:08,373 - ollama_language_tools.english_to_any_audio - INFO - Initialized EnglishToAnyTranslator with model: llama3.2
+2025-11-01 02:38:08,374 - ollama_language_tools.english_to_any_audio - INFO - Generating audio for telugu
+2025-11-01 02:38:08,745 - ollama_language_tools.english_to_any_audio - INFO - Audio saved to: C:\Users\ngoku\Downloads\hackathon\audio_outputs\translation_telugu_20251101_023808.mp3
+2025-11-01 02:38:08,777 - ollama_language_tools.english_to_any_audio - WARNING - Could not play audio: [WinError 2] The system cannot find the file specified
+2025-11-01 02:38:13,455 - ollama_language_tools.english_to_any_audio - INFO - Initialized EnglishToAnyTranslator with model: llama3.2
+2025-11-01 02:38:13,455 - ollama_language_tools.english_to_any_audio - INFO - Generating audio for telugu
+2025-11-01 02:38:17,795 - ollama_language_tools.english_to_any_audio - INFO - Audio saved to: C:\Users\ngoku\Downloads\hackathon\audio_outputs\translation_telugu_20251101_023813.mp3
+2025-11-01 02:38:17,824 - ollama_language_tools.english_to_any_audio - WARNING - Could not play audio: [WinError 2] The system cannot find the file specified
+2025-11-01 02:45:12,785 - ollama_language_tools.any_to_english - INFO - Initialized AnyToEnglishTranslator with model: llama3.2
+2025-11-01 02:45:12,786 - ollama_language_tools.any_to_english - INFO - Starting translation to English
+2025-11-01 02:45:21,574 - ollama_language_tools.any_to_english - INFO - Translation successful
+2025-11-01 02:45:49,756 - ollama_language_tools.english_to_any_audio - INFO - Initialized EnglishToAnyTranslator with model: llama3.2
+2025-11-01 02:45:49,756 - ollama_language_tools.english_to_any_audio - INFO - Starting translation to hindi
+2025-11-01 02:46:08,263 - ollama_language_tools.english_to_any_audio - INFO - Translation successful
+2025-11-01 02:56:46,966 - ollama_language_tools.spell_corrector - INFO - Initialized SpellCorrector with model: llama3.2
+2025-11-01 02:56:46,966 - ollama_language_tools.spell_corrector - INFO - Starting spell correction
+2025-11-01 02:57:00,331 - ollama_language_tools.spell_corrector - INFO - Spell correction successful
+2025-11-01 02:59:12,413 - ollama_language_tools.spell_corrector - INFO - Initialized SpellCorrector with model: llama3.2
+2025-11-01 02:59:12,414 - ollama_language_tools.spell_corrector - INFO - Starting spell correction
+2025-11-01 02:59:20,038 - ollama_language_tools.spell_corrector - INFO - Spell correction successful
+2025-11-01 03:01:50,833 - ollama_language_tools.spell_corrector - INFO - Initialized SpellCorrector with model: llama3.2
+2025-11-01 03:01:50,833 - ollama_language_tools.spell_corrector - INFO - Starting spell correction
+2025-11-01 03:01:58,326 - ollama_language_tools.spell_corrector - INFO - Spell correction successful
+2025-11-01 05:17:53,373 - ollama_language_tools.spell_corrector - INFO - Initialized SpellCorrector with model: llama3.2
+2025-11-01 05:17:53,376 - ollama_language_tools.spell_corrector - INFO - Starting spell correction
+2025-11-01 05:18:06,372 - ollama_language_tools.spell_corrector - INFO - Spell correction successful
+2025-11-01 06:22:33,924 - ollama_language_tools.spell_corrector - INFO - Initialized SpellCorrector with model: llama3.2
+2025-11-01 06:22:33,928 - ollama_language_tools.spell_corrector - INFO - Starting spell correction
+2025-11-01 06:22:49,973 - ollama_language_tools.spell_corrector - INFO - Spell correction successful
+2025-11-01 09:02:02,841 - ollama_language_tools.spell_corrector - INFO - Initialized SpellCorrector with model: llama3.2
+2025-11-01 09:02:02,844 - ollama_language_tools.spell_corrector - INFO - Starting spell correction
+2025-11-01 09:02:19,726 - ollama_language_tools.spell_corrector - INFO - Spell correction successful
+2025-11-01 09:19:10,576 - ollama_language_tools.spell_corrector - INFO - Initialized SpellCorrector with model: llama3.2
+2025-11-01 09:19:10,578 - ollama_language_tools.spell_corrector - INFO - Starting spell correction
+2025-11-01 09:19:24,099 - ollama_language_tools.spell_corrector - INFO - Spell correction successful
+2025-11-01 09:20:54,173 - ollama_language_tools.spell_corrector - INFO - Initialized SpellCorrector with model: llama3.2
+2025-11-01 09:20:54,174 - ollama_language_tools.spell_corrector - INFO - Starting spell correction
+2025-11-01 09:20:57,454 - ollama_language_tools.spell_corrector - INFO - Spell correction successful
+2025-11-01 09:32:12,771 - ollama_language_tools.any_to_english - INFO - Initialized AnyToEnglishTranslator with model: llama3.2
+2025-11-01 09:32:12,772 - ollama_language_tools.any_to_english - INFO - Starting translation to English
+2025-11-01 09:32:30,909 - ollama_language_tools.any_to_english - INFO - Translation successful
+2025-11-01 09:32:58,084 - ollama_language_tools.spell_corrector - INFO - Initialized SpellCorrector with model: llama3.2
+2025-11-01 09:32:58,088 - ollama_language_tools.spell_corrector - INFO - Starting spell correction
+2025-11-01 09:33:01,122 - ollama_language_tools.spell_corrector - INFO - Spell correction successful
+2025-11-01 11:57:13,046 - ollama_language_tools.spell_corrector - INFO - Initialized SpellCorrector with model: llama3.2
+2025-11-01 11:57:13,050 - ollama_language_tools.spell_corrector - INFO - Starting spell correction
+2025-11-01 11:57:30,407 - ollama_language_tools.spell_corrector - INFO - Spell correction successful
+2025-11-01 11:58:24,739 - ollama_language_tools.any_to_english - INFO - Initialized AnyToEnglishTranslator with model: llama3.2
+2025-11-01 11:58:24,740 - ollama_language_tools.any_to_english - INFO - Starting translation to English
+2025-11-01 11:58:27,967 - ollama_language_tools.any_to_english - INFO - Translation successful
+2025-11-01 11:59:00,395 - ollama_language_tools.spell_corrector - INFO - Initialized SpellCorrector with model: llama3.2
+2025-11-01 11:59:00,397 - ollama_language_tools.spell_corrector - INFO - Starting spell correction
+2025-11-01 11:59:03,252 - ollama_language_tools.spell_corrector - INFO - Spell correction successful
+2025-11-01 12:26:36,259 - ollama_language_tools.any_to_english - INFO - Initialized AnyToEnglishTranslator with model: llama3.2
+2025-11-01 12:26:36,261 - ollama_language_tools.any_to_english - INFO - Starting translation to English
+2025-11-01 12:26:53,245 - ollama_language_tools.any_to_english - INFO - Translation successful
+2025-11-01 12:27:26,188 - ollama_language_tools.english_to_any_audio - INFO - Initialized EnglishToAnyTranslator with model: llama3.2
+2025-11-01 12:27:26,198 - ollama_language_tools.english_to_any_audio - INFO - Starting translation to greek
+2025-11-01 12:27:35,439 - ollama_language_tools.english_to_any_audio - INFO - Translation successful
+2025-11-01 12:27:35,450 - ollama_language_tools.spell_corrector - INFO - Initialized SpellCorrector with model: llama3.2
+2025-11-01 12:27:35,452 - ollama_language_tools.spell_corrector - INFO - Starting spell correction
+2025-11-01 12:27:38,499 - ollama_language_tools.spell_corrector - INFO - Spell correction successful
+2025-11-01 12:28:07,144 - ollama_language_tools.english_to_any_audio - INFO - Initialized EnglishToAnyTranslator with model: llama3.2
+2025-11-01 12:28:07,151 - ollama_language_tools.english_to_any_audio - INFO - Generating audio for greek
+2025-11-01 12:28:13,548 - ollama_language_tools.english_to_any_audio - INFO - Initialized EnglishToAnyTranslator with model: llama3.2
+2025-11-01 12:28:13,553 - ollama_language_tools.english_to_any_audio - INFO - Generating audio for greek
+2025-11-01 12:28:19,514 - ollama_language_tools.english_to_any_audio - INFO - Audio saved to: C:\Users\prita\Downloads\hac\audio_outputs\translation_greek_20251101_122807.mp3
+2025-11-01 12:28:19,603 - ollama_language_tools.english_to_any_audio - WARNING - Could not play audio: [WinError 2] The system cannot find the file specified
+2025-11-01 12:28:24,713 - ollama_language_tools.english_to_any_audio - INFO - Audio saved to: C:\Users\prita\Downloads\hac\audio_outputs\translation_greek_20251101_122813.mp3
+2025-11-01 12:28:24,790 - ollama_language_tools.english_to_any_audio - WARNING - Could not play audio: [WinError 2] The system cannot find the file specified
+2025-11-01 12:28:33,447 - ollama_language_tools.english_to_any_audio - INFO - Initialized EnglishToAnyTranslator with model: llama3.2
+2025-11-01 12:28:33,450 - ollama_language_tools.english_to_any_audio - INFO - Generating audio for greek
+2025-11-01 12:28:35,095 - ollama_language_tools.english_to_any_audio - INFO - Initialized EnglishToAnyTranslator with model: llama3.2
+2025-11-01 12:28:35,098 - ollama_language_tools.english_to_any_audio - INFO - Generating audio for greek
+2025-11-01 12:28:36,442 - ollama_language_tools.english_to_any_audio - INFO - Initialized EnglishToAnyTranslator with model: llama3.2
+2025-11-01 12:28:36,443 - ollama_language_tools.english_to_any_audio - INFO - Generating audio for greek
+2025-11-01 12:28:36,688 - ollama_language_tools.english_to_any_audio - INFO - Initialized EnglishToAnyTranslator with model: llama3.2
+2025-11-01 12:28:36,694 - ollama_language_tools.english_to_any_audio - INFO - Generating audio for greek
+2025-11-01 12:28:40,827 - ollama_language_tools.english_to_any_audio - INFO - Initialized EnglishToAnyTranslator with model: llama3.2
+2025-11-01 12:28:40,936 - ollama_language_tools.english_to_any_audio - INFO - Generating audio for greek
+2025-11-01 12:28:45,875 - ollama_language_tools.english_to_any_audio - INFO - Audio saved to: C:\Users\prita\Downloads\hac\audio_outputs\translation_greek_20251101_122833.mp3
+2025-11-01 12:28:46,012 - ollama_language_tools.english_to_any_audio - WARNING - Could not play audio: [WinError 2] The system cannot find the file specified
+2025-11-01 12:28:50,130 - ollama_language_tools.english_to_any_audio - INFO - Audio saved to: C:\Users\prita\Downloads\hac\audio_outputs\translation_greek_20251101_122836.mp3
+2025-11-01 12:28:50,204 - ollama_language_tools.english_to_any_audio - WARNING - Could not play audio: [WinError 2] The system cannot find the file specified
+2025-11-01 12:28:50,888 - ollama_language_tools.english_to_any_audio - INFO - Audio saved to: C:\Users\prita\Downloads\hac\audio_outputs\translation_greek_20251101_122835.mp3
+2025-11-01 12:28:50,938 - ollama_language_tools.english_to_any_audio - WARNING - Could not play audio: [WinError 2] The system cannot find the file specified
+2025-11-01 12:28:53,469 - ollama_language_tools.english_to_any_audio - INFO - Audio saved to: C:\Users\prita\Downloads\hac\audio_outputs\translation_greek_20251101_122836.mp3
+2025-11-01 12:28:53,532 - ollama_language_tools.english_to_any_audio - WARNING - Could not play audio: [WinError 2] The system cannot find the file specified
+2025-11-01 12:28:53,550 - ollama_language_tools.english_to_any_audio - INFO - Audio saved to: C:\Users\prita\Downloads\hac\audio_outputs\translation_greek_20251101_122840.mp3
+2025-11-01 12:28:53,613 - ollama_language_tools.english_to_any_audio - WARNING - Could not play audio: [WinError 2] The system cannot find the file specified
+2025-11-01 12:31:51,164 - ollama_language_tools.spell_corrector - INFO - Initialized SpellCorrector with model: llama3.2
+2025-11-01 12:31:51,170 - ollama_language_tools.spell_corrector - INFO - Starting spell correction
+2025-11-01 12:31:54,601 - ollama_language_tools.spell_corrector - INFO - Spell correction successful
+2025-11-01 12:32:11,583 - ollama_language_tools.any_to_english - INFO - Initialized AnyToEnglishTranslator with model: llama3.2
+2025-11-01 12:32:11,584 - ollama_language_tools.any_to_english - INFO - Starting translation to English
+2025-11-01 12:32:14,918 - ollama_language_tools.any_to_english - INFO - Translation successful
+2025-11-01 12:32:34,335 - ollama_language_tools.english_to_any_audio - INFO - Initialized EnglishToAnyTranslator with model: llama3.2
+2025-11-01 12:32:34,337 - ollama_language_tools.english_to_any_audio - INFO - Starting translation to greek
+2025-11-01 12:32:44,904 - ollama_language_tools.english_to_any_audio - INFO - Translation successful
+2025-11-01 12:32:44,909 - ollama_language_tools.spell_corrector - INFO - Initialized SpellCorrector with model: llama3.2
+2025-11-01 12:32:44,913 - ollama_language_tools.spell_corrector - INFO - Starting spell correction
+2025-11-01 12:32:48,028 - ollama_language_tools.spell_corrector - INFO - Spell correction successful
+2025-11-01 12:32:51,475 - ollama_language_tools.english_to_any_audio - INFO - Initialized EnglishToAnyTranslator with model: llama3.2
+2025-11-01 12:32:51,478 - ollama_language_tools.english_to_any_audio - INFO - Generating audio for greek
+2025-11-01 12:33:06,262 - ollama_language_tools.english_to_any_audio - INFO - Audio saved to: C:\Users\prita\Downloads\hac\audio_outputs\translation_greek_20251101_123251.mp3
+2025-11-01 12:33:06,425 - ollama_language_tools.english_to_any_audio - WARNING - Could not play audio: [WinError 2] The system cannot find the file specified
+2025-11-01 12:40:54,807 - ollama_language_tools.any_to_english - INFO - Initialized AnyToEnglishTranslator with model: llama3.2
+2025-11-01 12:40:54,809 - ollama_language_tools.any_to_english - INFO - Starting translation to English
+2025-11-01 12:41:16,886 - ollama_language_tools.any_to_english - INFO - Translation successful
+2025-11-01 12:41:49,266 - ollama_language_tools.english_to_any_audio - INFO - Initialized EnglishToAnyTranslator with model: llama3.2
+2025-11-01 12:41:49,267 - ollama_language_tools.english_to_any_audio - INFO - Starting translation to greek
+2025-11-01 12:41:56,414 - ollama_language_tools.english_to_any_audio - INFO - Translation successful
+2025-11-01 12:41:56,416 - ollama_language_tools.spell_corrector - INFO - Initialized SpellCorrector with model: llama3.2
+2025-11-01 12:41:56,417 - ollama_language_tools.spell_corrector - INFO - Starting spell correction
+2025-11-01 12:41:59,108 - ollama_language_tools.spell_corrector - INFO - Spell correction successful
+2025-11-01 12:43:08,179 - ollama_language_tools.spell_corrector - INFO - Initialized SpellCorrector with model: llama3.2
+2025-11-01 12:43:08,183 - ollama_language_tools.spell_corrector - INFO - Starting spell correction
+2025-11-01 12:43:10,876 - ollama_language_tools.spell_corrector - INFO - Spell correction successful
+2025-11-01 13:04:03,505 - ollama_language_tools.spell_corrector - INFO - Initialized SpellCorrector with model: llama3.2
+2025-11-01 13:04:03,508 - ollama_language_tools.spell_corrector - INFO - Starting spell correction
+2025-11-01 13:04:20,617 - ollama_language_tools.spell_corrector - INFO - Spell correction successful
